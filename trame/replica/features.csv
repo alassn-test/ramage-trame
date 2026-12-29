@@ -1,0 +1,43 @@
+feature,area,priority,original,clone,notes
+Séquenceur à pas avec une ligne par son,séquenceur,must,yes,yes,
+Force réglable par pas,séquenceur,must,yes,yes,
+Panoramique et hauteur par pas,séquenceur,should,yes,no,
+Roulements sur un pas,séquenceur,should,yes,yes,clic droit
+Swing,séquenceur,should,yes,yes,réglage global
+Dessiner déplacer étirer effacer des notes,piano roll,must,yes,yes,
+Accords prêts à poser,piano roll,should,yes,yes,
+Gammes surlignées et aimantation à la gamme,piano roll,should,yes,yes,
+Notes glissées,piano roll,should,yes,yes,
+Notes fantômes des autres sons,piano roll,should,yes,yes,
+Transformations (caler lier arpéger humaniser),piano roll,should,yes,yes,
+Bande de contrôle par note,piano roll,should,yes,partial,force seulement
+Clips de motif d'audio et d'automation,arrangement,must,yes,yes,20 pistes
+Couper répéter dupliquer boucler,arrangement,must,yes,yes,
+Plusieurs arrangements par projet,arrangement,could,yes,no,
+Mode scène à déclencher en direct,arrangement,could,yes,no,
+Mixeur avec effets en chaîne,mixeur,must,yes,yes,16 tranches
+Routage et envois,mixeur,should,yes,partial,un envoi par tranche
+Compression déclenchée par un autre son,mixeur,should,yes,yes,effet Pompe
+Effets fournis,mixeur,must,yes,partial,12 effets
+Automation des réglages,automation,must,yes,partial,volumes panoramiques envois et une partie des effets et des sons
+Automation du tempo,automation,should,yes,no,
+Synthétiseurs fournis,sons,must,yes,partial,4 moteurs et une cinquantaine de sons
+Échantillonneur,sons,must,yes,yes,
+Extensions tierces VST,sons,must,yes,no,impossible dans un navigateur
+Importer de l'audio,audio,must,yes,yes,
+Enregistrer au micro,audio,must,yes,yes,testé avec un micro simulé
+Étirer l'audio sans changer la hauteur,audio,should,yes,yes,
+Éditeur d'onde détaillé,audio,could,yes,no,
+Correction de hauteur de la voix,audio,could,yes,no,
+Clavier MIDI,entrées,must,yes,partial,écrit mais pas essayé avec un vrai clavier
+Jouer et enregistrer au clavier de l'ordinateur,entrées,should,yes,yes,
+Importer un fichier MIDI,entrées,should,yes,yes,
+Exporter en WAV et MP3,export,must,yes,yes,
+Exporter les pistes séparées,export,should,yes,yes,
+Exporter en MIDI,export,could,yes,yes,
+Annuler et rétablir,projet,must,yes,yes,
+Enregistrer et rouvrir,projet,must,yes,yes,
+Mesures autres que 4/4,projet,should,yes,no,
+Bibliothèque d'usine de l'original,sons,could,yes,skip,contenu sous licence
+Chaque son relié d'office à sa tranche de mixeur,mixeur,should,no,yes,ajout de Trame
+Interface tactile au téléphone,général,should,no,yes,ajout de Trame
