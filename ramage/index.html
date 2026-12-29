@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ramage, studio de voix</title>
+<meta name="claude:search" content="Studio de voix en français : on écrit un texte, on choisit un oiseau, et il le lit à voix haute en 31 langues. On y mélange dix voix gratuites pour en créer de nouvelles, on y copie sa propre voix au micro, on monte des dialogues à plusieurs, on change la voix d’un enregistrement et on ajoute des bruitages. Synthèse vocale, text to speech, voix off, voice changer, calculés sur l’appareil. Grands aplats de couleur, oiseaux dessinés dont le bec s’ouvre.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#parler" aria-label="Ramage, accueil"><span id="logo"></span><b>Ramage</b></a>
+  <nav id="nav" aria-label="Rubriques">
+    <a href="#parler">Parler</a><a href="#dialogue">Dialogue</a><a href="#voix">Voix</a><a href="#transformer">Transformer</a><a href="#bruitages">Bruitages</a>
+  </nav>
+  <button id="moteur" class="puce" type="button"></button>
+  <button id="regles" class="nu" type="button">Règles</button>
+</header>
+
+<main>
+<section id="v-parler" class="vue parler">
+  <div class="scene" id="scene">
+    <div class="decor" id="decor"></div>
+    <div class="grand" id="grand"></div>
+    <div class="qui"><h1 id="quiNom"></h1><p id="quiDesc"></p><button class="surscene" id="extrait" type="button"></button></div>
+    <p class="soustitre" id="soustitre" aria-live="off"></p>
+    <div class="fil" id="fil" role="radiogroup" aria-label="Choisir la voix"></div>
+  </div>
+  <div class="pupitre">
+    <div class="outils">
+      <label class="ch">Langue <select id="langue"></select></label>
+      <button class="nu" id="traduire" type="button" hidden></button>
+      <span class="ins" role="group" aria-label="Insérer dans le texte"><button type="button" data-ins="[pause 1 s]">Pause</button><button type="button" data-ins="[respiration]">Respiration</button><button type="button" data-ins="[soupir]">Soupir</button><button type="button" data-ins="[rire]">Rire</button></span>
+      <button class="nu" id="carnet" type="button">Prononciations</button>
+    </div>
+    <div class="feuille"><div id="miroir" aria-hidden="true"></div><textarea id="texte" aria-label="Texte à dire" spellcheck="true" placeholder="Écrivez ou collez le texte à dire."></textarea></div>
+    <p class="compte" id="compte"></p>
+    <div class="reglages">
+      <label>Vitesse <output id="oVitesse"></output><input id="vitesse" type="range" min="0.7" max="1.5" step="0.05" value="1"></label>
+      <label>Hauteur <output id="oHauteur"></output><input id="hauteur" type="range" min="-5" max="5" step="0.5" value="0"></label>
+      <label>Soin <select id="pas"><option value="5">Rapide</option><option value="8" selected>Normal</option><option value="16">Soigné, deux fois plus long</option></select></label>
+      <label>Effet <select id="effet"></select></label>
+    </div>
+    <div class="action"><button class="fort" id="go" type="button"></button><span id="etat" role="status"></span></div>
+    <div id="prise" class="prise"></div>
+  </div>
+  <div class="historique" id="historique"></div>
+</section>
+
+<section id="v-dialogue" class="vue etroit" hidden>
+  <div class="tete-vue"><input id="dNom" class="titre" aria-label="Nom du dialogue" maxlength="80"><div class="boutons"><button id="dScript" type="button">Coller un script</button><button id="dJouer" class="fort" type="button"></button><button id="dExport" type="button">Exporter</button></div></div>
+  <p class="compte" id="dCompte" role="status"></p>
+  <div id="lignes"></div>
+  <div class="ajout"><button id="dPlus" type="button"></button><button id="dBruit" type="button"></button></div>
+</section>
+
+<section id="v-voix" class="vue" hidden>
+  <div class="deux"><a class="creer" href="#melanger" id="tMel"></a><a class="creer" href="#ma-voix" id="tMoi"></a></div>
+  <div id="mesVoix"></div>
+  <h2>Les dix voix d’origine</h2>
+  <div class="voliere" id="origine"></div>
+</section>
+
+<section id="v-melanger" class="vue atelier" hidden></section>
+<section id="v-ma-voix" class="vue atelier" hidden></section>
+<section id="v-transformer" class="vue atelier" hidden></section>
+
+<section id="v-bruitages" class="vue etroit" hidden>
+  <div class="tete-vue"><h1>Bruitages</h1><div class="boutons"><label class="ch">Durée <select id="bDuree"><option value="0">habituelle</option><option value="3">3 s</option><option value="6">6 s</option><option value="15">15 s</option><option value="30">30 s</option><option value="60">1 min</option></select></label><label class="ch">Force <input id="bForce" type="range" min="0" max="1" step="0.05" value="0.55"></label></div></div>
+  <p class="compte">Chaque son est calculé sur place et change à chaque variante. Aucun enregistrement : vous pouvez les utiliser partout.</p>
+  <div class="planche" id="planche"></div>
+</section>
+</main>
+
+<div id="annonce" role="status" aria-live="polite"></div>
+<script src="js/texte.js"></script><script src="js/oiseaux.js"></script><script src="js/son.js"></script><script src="js/bruitages.js"></script><script src="js/moteur.js"></script><script src="js/garde.js"></script><script src="js/app.js"></script><script src="js/vues.js"></script>
+</body>
+</html>

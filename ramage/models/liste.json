@@ -1,0 +1,53 @@
+{
+ "duree": {
+  "groupe": "parole",
+  "octets": 1187626,
+  "sha": "6d97e8c88937",
+  "parts": [
+   "models/duree-1.bin"
+  ]
+ },
+ "texte": {
+  "groupe": "parole",
+  "octets": 9892246,
+  "sha": "6045ef91f612",
+  "parts": [
+   "models/texte-1.bin"
+  ]
+ },
+ "chant": {
+  "groupe": "parole",
+  "octets": 65678141,
+  "sha": "d975e1c824e7",
+  "parts": [
+   "models/chant-1.bin",
+   "models/chant-2.bin",
+   "models/chant-3.bin"
+  ]
+ },
+ "onde": {
+  "groupe": "parole",
+  "octets": 25705033,
+  "sha": "fd5e4d8ebcb9",
+  "parts": [
+   "models/onde-1.bin"
+  ]
+ },
+ "empreinte": {
+  "groupe": "timbre",
+  "octets": 2339835,
+  "sha": "848945808a40",
+  "parts": [
+   "models/empreinte-1.bin"
+  ]
+ },
+ "timbre": {
+  "groupe": "timbre",
+  "octets": 33724016,
+  "sha": "83331d923e90",
+  "parts": [
+   "models/timbre-1.bin",
+   "models/timbre-2.bin"
+  ]
+ }
+}

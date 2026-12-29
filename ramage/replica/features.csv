@@ -1,0 +1,30 @@
+feature,area,priority,original,clone,notes
+Texte en voix,parler,must,yes,yes,
+Plusieurs langues,parler,must,yes,yes,31 langues
+"Réglages de voix (vitesse, hauteur, soin)",parler,must,yes,yes,
+"Expressions dans le texte (rire, soupir, respiration)",parler,should,yes,partial,"3 balises, effet discret"
+Émotions dirigées par consigne libre,parler,should,yes,no,le moteur gratuit ne le permet pas
+Historique des prises,parler,must,yes,yes,"40 dernières, sur l’appareil"
+Écoute pendant la fabrication,parler,should,yes,yes,phrase par phrase
+Dictionnaire de prononciation,parler,should,yes,yes,
+Export MP3 et WAV,parler,must,yes,yes,
+Bibliothèque de voix,voix,must,yes,partial,"10 voix d’origine, contre des milliers"
+Création de voix par description,voix,must,yes,partial,"mélange des 10 voix, pas une génération libre"
+Copie de voix à partir d’un court extrait,voix,must,yes,partial,"timbre ressemblant, intonations de la voix porteuse"
+"Copie professionnelle, avec entraînement",voix,could,yes,no,
+Marché de voix partagées,voix,could,yes,no,
+Changement de voix d’un enregistrement,transformer,must,yes,partial,"ressemblance partielle, 3 min au plus"
+Isolation de la voix dans le bruit,transformer,could,yes,no,
+Projet long à plusieurs voix,dialogue,must,yes,yes,
+"Un personnage, une voix",dialogue,should,yes,yes,
+Refaire une seule réplique,dialogue,must,yes,yes,
+Silences réglables,dialogue,should,yes,yes,
+Bruitages dans le projet,dialogue,should,yes,yes,aussi en fond
+Sous-titres,dialogue,should,yes,yes,SRT
+Vidéo dans le projet,dialogue,could,yes,no,
+Musique générée,dialogue,could,yes,no,
+Bruitages depuis une description libre,bruitages,should,yes,partial,"22 bruitages calculés, réglables"
+Doublage automatique d’une vidéo,doublage,should,yes,no,"traduire le texte est possible, pas la vidéo"
+Transcription,transcription,should,yes,no,
+Agents vocaux en direct,agents,could,yes,no,
+API pour développeurs,api,could,yes,no,
