@@ -1,0 +1,4 @@
+Piano : Salamander Grand Piano V3, Alexander Holm, licence CC BY 3.0
+https://archive.org/details/SalamanderGrandPianoV3
+Orgue, harmonium, guitare, violon : tonejs-instruments (Nicholaus Brosowsky), échantillons CC BY 3.0
+https://github.com/nbrosowsky/tonejs-instruments
